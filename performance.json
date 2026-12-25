@@ -1,17 +1,17 @@
 {
-  "generated_at": "2026-11-20T17:30-0400",
-  "n_signals_logged": 44,
+  "generated_at": "2026-12-25T17:30-0400",
+  "n_signals_logged": 47,
   "model_a": {
-    "n_total": 40,
-    "n_correct": 17,
-    "accuracy_pct": 0.425,
-    "n_up": 19,
-    "n_neutral": 21,
-    "up_accuracy_pct": 0.421,
-    "neutral_accuracy_pct": 0.429,
-    "n_normal": 7,
+    "n_total": 42,
+    "n_correct": 18,
+    "accuracy_pct": 0.429,
+    "n_up": 20,
+    "n_neutral": 22,
+    "up_accuracy_pct": 0.45,
+    "neutral_accuracy_pct": 0.409,
+    "n_normal": 9,
     "n_risk": 33,
-    "normal_accuracy_pct": 0.429,
+    "normal_accuracy_pct": 0.444,
     "risk_accuracy_pct": 0.424
   },
   "signal_history": [
@@ -373,6 +373,24 @@
       "action": "SKIP",
       "actual_return": 0.102,
       "correct": false,
+      "risk_state": "NORMAL"
+    },
+    {
+      "date": "2026-11-23",
+      "direction": "NEUTRAL",
+      "vote": "9/9",
+      "action": "SKIP",
+      "actual_return": 0.1917,
+      "correct": false,
+      "risk_state": "NORMAL"
+    },
+    {
+      "date": "2026-12-21",
+      "direction": "UP",
+      "vote": "5/9",
+      "action": "BUY_SKIP",
+      "actual_return": 0.0058,
+      "correct": true,
       "risk_state": "NORMAL"
     }
   ]
