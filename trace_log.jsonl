@@ -41,3 +41,4 @@
 {"signal_date": "2026-11-21", "logged_at": "2026-11-20T17:05:06-0400", "consensus_a": "NEUTRAL", "vote_sum_a": 9, "vote_th_a": 7, "match_signal": true, "close_prev": 25028.98}
 {"signal_date": "2026-12-20", "logged_at": "2026-12-19T17:05:06-0400", "consensus_a": "UP", "vote_sum_a": 5, "vote_th_a": 7, "match_signal": true, "close_prev": 27826.76}
 {"signal_date": "2026-12-25", "logged_at": "2026-12-24T17:05:08-0400", "consensus_a": "UP", "vote_sum_a": 4, "vote_th_a": 7, "match_signal": true, "close_prev": 28003.51}
+{"signal_date": "2026-12-26", "logged_at": "2026-12-25T17:05:06-0400", "consensus_a": "UP", "vote_sum_a": 4, "vote_th_a": 7, "match_signal": true, "close_prev": 28003.51}
